@@ -1,0 +1,263 @@
+{
+  "meta": {
+    "name": "Your Name",
+    "handle": "yourname",
+    "role": "Full-Stack Developer & AI Enthusiast",
+    "tagline": "console.log(\"turning coffee into code\");",
+    "subline": "I build things for the web — from data-driven front ends to the AI models running quietly behind them. This portfolio, its content, and even its cat are fully driven by data.json — edit that file and everything here updates.",
+    "location": "Somewhere, Earth",
+    "resumeUrl": ""
+  },
+  "preloader": {
+    "enabled": true,
+    "lines": [
+      "npm install portfolio",
+      "compiling components...",
+      "optimizing assets...",
+      "waking up the cat...",
+      "ready."
+    ]
+  },
+  "nav": [
+    {
+      "id": "about",
+      "label": "about.md"
+    },
+    {
+      "id": "skills",
+      "label": "skills.json"
+    },
+    {
+      "id": "experience",
+      "label": "experience.log"
+    },
+    {
+      "id": "education",
+      "label": "education.log"
+    },
+    {
+      "id": "certifications",
+      "label": "certs/"
+    },
+    {
+      "id": "projects",
+      "label": "projects/"
+    },
+    {
+      "id": "testimonials",
+      "label": "testimonials.txt"
+    },
+    {
+      "id": "blog",
+      "label": "blog/"
+    },
+    {
+      "id": "contact",
+      "label": "contact.sh"
+    }
+  ],
+  "about": {
+    "paragraphs": [
+      "I'm a developer who likes working across the whole stack — from the database schema up to the interface someone actually touches. I care about code that's easy to read six months later, not just code that works today.",
+      "Lately I've been spending a lot of time in the AI/ML space — retrieval-augmented generation, classification models, and the plumbing that turns a research notebook into something a real user can rely on.",
+      "Outside of the editor, I like public speaking, contributing to student tech communities, and finding the smallest possible way to explain a complicated system."
+    ]
+  },
+  "skills": {
+    "categories": [
+      {
+        "name": "Languages & Backend",
+        "icon": "code",
+        "items": [
+          "Java",
+          "Python",
+          "Node.js",
+          "Express",
+          "PHP",
+          "MySQL"
+        ]
+      },
+      {
+        "name": "Frontend & Mobile",
+        "icon": "laptop",
+        "items": [
+          "React",
+          "Flutter",
+          "JavaScript",
+          "HTML/CSS"
+        ]
+      },
+      {
+        "name": "AI / ML & Data",
+        "icon": "cpu",
+        "items": [
+          "LangChain",
+          "XGBoost",
+          "PyTorch",
+          "Vector Databases"
+        ]
+      },
+      {
+        "name": "Infra & Tools",
+        "icon": "terminal",
+        "items": [
+          "Firebase",
+          "Docker",
+          "Git",
+          "AWS"
+        ]
+      }
+    ]
+  },
+  "experience": [
+    {
+      "role": "Software Engineering Intern",
+      "org": "Company Name",
+      "period": "2026 — Present",
+      "points": [
+        "Shipped features across a Java / Spring Boot backend and a PHP-driven front end.",
+        "Worked on mobile-facing features with Flutter and Firebase.",
+        "Learned the full lifecycle: requirements, code review, and release, on a live product."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "BSc (Hons) in Computer Science",
+      "school": "Your University",
+      "period": "20XX — 20XX",
+      "points": [
+        "Relevant coursework: software engineering, algorithms, machine learning, web technologies."
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certification Name One",
+      "issuer": "Issuing Body",
+      "date": "2026",
+      "note": "One line on what this covered or why it mattered.",
+      "credentialUrl": ""
+    },
+    {
+      "name": "Certification Name Two",
+      "issuer": "Issuing Body",
+      "date": "2025",
+      "note": "One line on what this covered or why it mattered.",
+      "credentialUrl": ""
+    },
+    {
+      "name": "Certification Name Three",
+      "issuer": "Issuing Body",
+      "date": "2025",
+      "note": "One line on what this covered or why it mattered.",
+      "credentialUrl": ""
+    }
+  ],
+  "activities": [
+    {
+      "name": "Public Speaking Club",
+      "role": "Member — practicing clear, confident communication",
+      "icon": "mic"
+    },
+    {
+      "name": "Student Tech Society",
+      "role": "Member — helping run events and workshops",
+      "icon": "award"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Project One",
+      "tag": "Full-Stack App",
+      "tagline": "A one-line hook that sums up what it does.",
+      "description": "A short paragraph describing the problem this project solves, who it's for, and what your role was building it.",
+      "tech": [
+        "React",
+        "Node.js",
+        "MongoDB"
+      ],
+      "role": "Solo build",
+      "repo": "https://github.com/your-username/project-one",
+      "demo": "https://project-one.example.com"
+    },
+    {
+      "title": "Project Two",
+      "tag": "AI / ML",
+      "tagline": "Another punchy one-liner.",
+      "description": "Describe the model, the data, and the outcome — what made this project interesting to build.",
+      "tech": [
+        "Python",
+        "LangChain",
+        "ChromaDB"
+      ],
+      "role": "Solo build",
+      "repo": "https://github.com/your-username/project-two",
+      "demo": ""
+    },
+    {
+      "title": "Project Three",
+      "tag": "Team Project",
+      "tagline": "What this project does, in one breath.",
+      "description": "Mention the team size, the stack, and the specific piece you owned.",
+      "tech": [
+        "Flutter",
+        "Firebase"
+      ],
+      "role": "Your role on the team",
+      "repo": "https://github.com/your-username/project-three",
+      "demo": ""
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Replace this with something a mentor, teammate, or client actually said about working with you — specifics land better than generic praise.",
+      "name": "Reviewer Name",
+      "role": "Their role, Company"
+    },
+    {
+      "quote": "A second quote about a different strength — reliability, communication, problem-solving, whatever's true.",
+      "name": "Reviewer Name",
+      "role": "Their role, Company"
+    },
+    {
+      "quote": "A third quote, ideally from a different context (a professor, a hackathon teammate, a client) to show range.",
+      "name": "Reviewer Name",
+      "role": "Their role, Company"
+    }
+  ],
+  "blog": [
+    {
+      "title": "Post Title One",
+      "excerpt": "A short teaser sentence describing what this post covers and why someone would want to read it.",
+      "date": "2026",
+      "tag": "Engineering",
+      "url": ""
+    },
+    {
+      "title": "Post Title Two",
+      "excerpt": "Another short teaser — write-ups on things you built, debugged, or learned the hard way work well here.",
+      "date": "2026",
+      "tag": "AI/ML",
+      "url": ""
+    },
+    {
+      "title": "Post Title Three",
+      "excerpt": "A third teaser sentence. Leave the url empty to just show the card without a link.",
+      "date": "2025",
+      "tag": "Notes",
+      "url": ""
+    }
+  ],
+  "contact": {
+    "blurb": "Have a role, a project, or just want to talk shop? My terminal is always open.",
+    "email": "your.email@example.com",
+    "github": "github.com/yourhandle",
+    "linkedin": "linkedin.com/in/yourhandle"
+  },
+  "cat": {
+    "enabled": true,
+    "name": "Byte",
+    "color": "#8b8b96"
+  }
+}
